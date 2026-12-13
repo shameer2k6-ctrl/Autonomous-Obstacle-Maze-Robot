@@ -6,7 +6,7 @@ A dual-mode 4WD autonomous mobile robot built on an **Arduino Uno R3** capable o
 * **Achievement:** 1st Position & 17,000 PKR Prize — Air University Competition
 * **Team Members:**
   * **Muhammad Anas** (`25-MCT-70`)
-  * **Shahmeer Hassan Riar** (`25-MCT-32`)
+  * **Shameer Hasan Riar** (`25-MCT-32`)
   * **Misbah Kanwal** (`25-MCT-60`)
 
 ## Hardware Summary
